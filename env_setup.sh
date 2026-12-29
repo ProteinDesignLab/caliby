@@ -3,6 +3,9 @@
 ENV_DIR=envs  # set this to your environment directory
 source ${ENV_DIR}/caliby/bin/activate
 
+# Prefer this checkout even if an older editable install treats caliby as a namespace package.
+export PYTHONPATH="${PWD}${PYTHONPATH:+:${PYTHONPATH}}"
+
 # Required for AtomWorks.
 # We don't need these environment variables for our use case,
 # but AtomWorks requires them to be set, so we set them to empty strings.

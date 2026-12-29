@@ -39,7 +39,7 @@ af2 = [
 ]
 
 [tool.setuptools.packages.find]
-exclude = ["tests", "scripts"]
+include = ["caliby", "caliby.*", "chroma", "chroma.*"]
 
 [tool.setuptools.package-data]
 caliby = ["configs/**/*.yaml"]
